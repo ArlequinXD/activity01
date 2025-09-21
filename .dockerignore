@@ -1,0 +1,10 @@
+ven310
+venv
+ven
+__pycache__
+*.pyc
+*.pyo
+.git
+.gitignore
+.env
+node_modules
